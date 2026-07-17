@@ -1,0 +1,18 @@
+{
+  "name": "skiprail",
+  "version": "1.0.0",
+  "description": "A skip list with an ASCII level-diagram renderer and an interactive CLI.",
+  "main": "lib/skiplist.js",
+  "bin": {
+    "skiprail": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "demo": "node bin/cli.js demo"
+  },
+  "license": "MIT",
+  "author": "neverlone",
+  "engines": {
+    "node": ">=18"
+  }
+}
